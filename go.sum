@@ -273,8 +273,8 @@ github.com/pulumi/appdash v0.0.0-20231130102222-75f619a67231 h1:vkHw5I/plNdTr435
 github.com/pulumi/appdash v0.0.0-20231130102222-75f619a67231/go.mod h1:murToZ2N9hNJzewjHBgfFdXhZKjY3z5cYC1VXk+lbFE=
 github.com/pulumi/inflector v0.2.1 h1:bqyiish3tq//vLeLiEstSFE5K7RNjy/ce47ed4QATu8=
 github.com/pulumi/inflector v0.2.1/go.mod h1:HUFCjcPTz96YtTuUlwG3i3EZG4WlniBvR9bd+iJxCUY=
-github.com/pulumi/pulumi-cloud-sdk/go v1.20261218.0 h1:neZSvV433GImJLc4aakw5GzjOuOTfrqs81cRGkt/8JM=
-github.com/pulumi/pulumi-cloud-sdk/go v1.20261218.0/go.mod h1:aMwd3130zrFnJzpXi0X+Jd9DidPGT2I5zwGOhqqQ/GA=
+github.com/pulumi/pulumi-cloud-sdk/go v1.20261221.0 h1:iVK+O0/YTIDwZiSx5SSjoa/8SFtbGXqyTaXeyTqr6ng=
+github.com/pulumi/pulumi-cloud-sdk/go v1.20261221.0/go.mod h1:aMwd3130zrFnJzpXi0X+Jd9DidPGT2I5zwGOhqqQ/GA=
 github.com/pulumi/pulumi-kubernetes/provider/v4 v4.0.0-20261221064128-24d714318c6e h1:mwzUq5/7rd9XhWlDweAFOz7WjznacGzQ4HLMai5n35A=
 github.com/pulumi/pulumi-kubernetes/provider/v4 v4.0.0-20261221064128-24d714318c6e/go.mod h1:LONPrYuu1jfmzaOoGVSGXQa6NHeETMpe2sEukZ6K9G4=
 github.com/pulumi/pulumi/pkg/v3 v3.282.0 h1:RgvnHCred+R0WlzsvmnUliAau832HhatjPKfvUlqKVg=
