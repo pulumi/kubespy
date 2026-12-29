@@ -5,7 +5,7 @@ go 1.26.10
 require (
 	github.com/fatih/color v1.18.0
 	github.com/mbrlabs/uilive v0.0.0-20170420192653-e481c8e66f15
-	github.com/pulumi/pulumi-kubernetes/provider/v4 v4.0.0-20261226065151-96e6d2102122
+	github.com/pulumi/pulumi-kubernetes/provider/v4 v4.0.0-20261229065223-62d7b3d7bb78
 	github.com/spf13/cobra v1.10.2
 	github.com/yudai/gojsondiff v1.0.0
 	k8s.io/apimachinery v0.37.4
